@@ -1,0 +1,4 @@
+venta_id,cliente_id,cliente_nombre,producto_id,producto_nombre,categoria,monto,fecha
+1,1,Juan,1,Laptop,Electrónica,1200.5,2025-09-01
+2,2,Maria,2,Silla,Hogar,80.0,2025-09-02
+3,3,Pedro,3,Mouse,Electrónica,25.0,2025-09-03
